@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Free Model Lite",
+    "description": "A trimmed channels-and-CLIs build: seven account channels (Qoder, Qoder CN, TRAE, Loomy, Raccoon, ZCode, Gemini), a CodeArts (Huawei Cloud) card, local CLI models, an OpenAI-compatible gateway, a run log and a usage dashboard."
+  }
+}

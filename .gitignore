@@ -1,0 +1,24 @@
+# 凭据与登录态（绝不入库）
+.credentials*
+**/.credentials*
+**/cookie.json
+**/*-credentials*.dpapi
+**/*fingerprint*.json
+**/_state/
+**/state.json
+
+# 运行日志
+*.log
+debug.log
+**/logs/
+npm-debug.log*
+
+# 本地安装与编辑器残留
+node_modules/
+.DS_Store
+Thumbs.db
+*.bak
+*.bak-ofm
+
+# 历史回退目录（用户自留，不上传）
+history/
